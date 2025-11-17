@@ -1,0 +1,12 @@
+{
+	"id": "mgraph-checker",
+	"name": "MGraph Checker",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Плагин для проверки структуры хранилища математического графа",
+	"author": "MGraph Team",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
+
